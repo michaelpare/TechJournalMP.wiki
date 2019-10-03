@@ -7,6 +7,7 @@ To configure PAT:
 1: Define inside and outside interfaces (See 5-1)
 
 2: Create an address pool for your public IP addresses that your internal clients can use. The following command only creates 1 IP:
+
 `R1(config)#ip nat pool test 192.168.1.2 192.168.1.2 netmask 255.255.255.0`
 
 3: Create an access-list that defines which internal IP's can use the Public IP pool.
