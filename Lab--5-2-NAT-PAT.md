@@ -13,6 +13,7 @@ To configure PAT:
 `R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255`
 
 4: Assign pool and access rule to interface with NAT statement. This says access-list 1 (192.168.1 addresses) can be translated to the PAT IP from the pool when going from inside to outside. Overload states that up to 64,000 clients can use the IP.
+
 `R1(config)#ip nat inside source list 1 pool test overload`
 
 If PAT is working, you should be able to show IP NAT translations:
